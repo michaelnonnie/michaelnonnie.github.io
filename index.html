@@ -403,7 +403,8 @@
 
     .skill-card,
     .edu-card,
-    .profile-card {
+    .profile-card,
+    .writing-card {
       padding: 1.05rem 1.1rem;
       background: var(--bg-card);
       border: 1px solid var(--line);
@@ -510,6 +511,32 @@
       color: var(--steel);
       font-size: 0.88rem;
       overflow-wrap: anywhere;
+    }
+
+    .writing-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      color: inherit;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .writing-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--line-strong);
+      color: inherit;
+    }
+
+    .writing-card strong {
+      color: var(--text);
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+
+    .writing-card span {
+      color: var(--steel);
+      font-size: 0.88rem;
     }
 
     .contact-panel {
@@ -777,6 +804,17 @@
             <span>michaelnonnie.<wbr>medium.com</span>
           </a>
         </div>
+      </section>
+
+      <section id="writing" aria-labelledby="writing-title">
+        <div class="section-head">
+          <h2 id="writing-title">Writing</h2>
+          <span class="section-kicker">Medium</span>
+        </div>
+        <a class="writing-card" href="https://michaelnonnie.medium.com/from-plumbers-helper-to-production-welder-building-a-career-in-skilled-manufacturing-in-dupage-7b3a1e7ce39a" rel="noopener noreferrer">
+          <strong>From Plumber's Helper to Production Welder: Building a Career in Skilled Manufacturing in DuPage County</strong>
+          <span>December 2026 · Medium</span>
+        </a>
       </section>
 
       <section id="contact" aria-labelledby="contact-title">
