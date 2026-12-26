@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Michael Nonnie — Production Operator &amp; ASME-Certified MIG Welder | Carol Stream, IL</title>
-  <meta name="description" content="Michael Nonnie is a Production Operator and ASME-Certified MIG Welder based in Carol Stream, Illinois. Currently operating weld lathes, pressure-testing stations, metal lathes, and punch presses at Temprite in West Chicago, IL. ASME MIG Welding Certified since 2021.">
+  <title>Michael Nonnie — Production Operator &amp; ASME-Certified GMAW (MIG) Welder | Carol Stream, IL</title>
+  <meta name="description" content="Michael Nonnie is a Production Operator and ASME-Certified GMAW (MIG) Welder based in Carol Stream, Illinois. Currently operating weld lathes, pressure-testing stations, metal lathes, and punch presses at Temprite in West Chicago, IL. ASME GMAW (MIG) Certified since 2021.">
   <meta name="author" content="Michael Nonnie">
   <meta name="robots" content="index, follow">
   <meta name="google-site-verification" content="9rdg9YZfTaC4V9rsg818SHX-HbvX_VJ8AN_pNicr7_w" />
@@ -14,8 +14,8 @@
 
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Michael Nonnie">
-  <meta property="og:title" content="Michael Nonnie — Production Operator &amp; ASME-Certified MIG Welder | Carol Stream, IL">
-  <meta property="og:description" content="Production Operator and ASME-Certified MIG Welder in Carol Stream, Illinois. Weld lathe, pressure testing, metal lathe, and punch press operations at Temprite.">
+  <meta property="og:title" content="Michael Nonnie — Production Operator &amp; ASME-Certified GMAW (MIG) Welder | Carol Stream, IL">
+  <meta property="og:description" content="Production Operator and ASME-Certified GMAW (MIG) Welder in Carol Stream, Illinois. Weld lathe, pressure testing, metal lathe, and punch press operations at Temprite.">
   <meta property="og:url" content="https://michaelnonnie.github.io/">
   <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://michaelnonnie.github.io/images/weld-lathe.jpg">
@@ -26,8 +26,8 @@
   <meta property="profile:last_name" content="Nonnie">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Michael Nonnie — Production Operator &amp; ASME-Certified MIG Welder">
-  <meta name="twitter:description" content="Production Operator and ASME-Certified MIG Welder based in Carol Stream, Illinois. Currently at Temprite in West Chicago, IL.">
+  <meta name="twitter:title" content="Michael Nonnie — Production Operator &amp; ASME-Certified GMAW (MIG) Welder">
+  <meta name="twitter:description" content="Production Operator and ASME-Certified GMAW (MIG) Welder based in Carol Stream, Illinois. Currently at Temprite in West Chicago, IL.">
   <meta name="twitter:image" content="https://michaelnonnie.github.io/images/weld-lathe.jpg">
   <meta name="twitter:image:alt" content="Dual-torch automated MIG weld lathe in operation — Michael Nonnie">
 
@@ -37,8 +37,8 @@
     "@type": "Person",
     "name": "Michael Nonnie",
     "url": "https://michaelnonnie.github.io/",
-    "image": "https://michaelnonnie.github.io/images/weld-lathe.jpg",
-    "jobTitle": "Production Operator & ASME-Certified MIG Welder",
+    "image": "https://michaelnonnie.github.io/images/michael-nonnie-headshot.jpg",
+    "jobTitle": "Production Operator & ASME-Certified GMAW (MIG) Welder",
     "email": "michaelnonnie89@gmail.com",
     "worksFor": { "@type": "Organization", "name": "Temprite" },
     "address": {
@@ -441,13 +441,46 @@
     }
 
     .about-panel {
+      display: grid;
+      gap: 1.2rem 1.55rem;
       padding: clamp(1.2rem, 3vw, 1.8rem);
+    }
+
+    .about-portrait {
+      margin: 0;
+      width: min(15.25rem, 68vw);
+      justify-self: center;
+    }
+
+    .about-portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: 40% 24%;
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 0.1rem);
+      background: #0b0e12;
+      box-shadow: var(--shadow);
     }
 
     .about-panel p {
       margin: 0;
       color: var(--muted);
       max-width: 68ch;
+    }
+
+    @media (min-width: 720px) {
+      .about-panel {
+        grid-template-columns: auto minmax(0, 1fr);
+        align-items: center;
+      }
+
+      .about-portrait {
+        width: 13.5rem;
+        justify-self: start;
+      }
     }
 
     .skills-grid,
@@ -668,7 +701,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#top">
         <span class="brand-name">Michael Nonnie</span>
-        <span class="brand-role">Production Operator · MIG Welder</span>
+        <span class="brand-role">Production Operator · GMAW (MIG) Welder</span>
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="#about">About</a>
@@ -687,14 +720,14 @@
         <div class="hero-copy-block">
           <p class="eyebrow">Carol Stream, Illinois</p>
           <h1 id="hero-title">Michael Nonnie</h1>
-          <p class="headline">Production Operator &amp; ASME-Certified MIG Welder</p>
+          <p class="headline">Production Operator &amp; ASME-Certified GMAW (MIG) Welder</p>
           <p class="hero-copy">Dedicated skilled trades and manufacturing professional. Currently operating weld lathes, pressure-testing stations, metal lathes, and punch presses at Temprite in West Chicago, IL.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="mailto:michaelnonnie89@gmail.com">Email Michael</a>
             <a class="btn btn-secondary" href="https://www.linkedin.com/in/michael-nonnie" rel="noopener noreferrer">LinkedIn profile</a>
           </div>
           <div class="meta-row" aria-label="Highlights">
-            <span class="chip">ASME MIG Certified since 2021</span>
+            <span class="chip">ASME GMAW (MIG) Certified since 2021</span>
             <span class="chip">Temprite · West Chicago, IL</span>
             <span class="chip">College of DuPage Welding Technology</span>
           </div>
@@ -718,7 +751,16 @@
           <span class="section-kicker">Summary</span>
         </div>
         <div class="panel about-panel">
-          <p>Dedicated skilled trades and manufacturing professional based in Carol Stream, IL. Currently operating weld lathes, pressure-testing stations, metal lathes, and punch presses at Temprite in West Chicago, IL. ASME MIG Welding Certified since 2021 (kept current) and advancing formal welding training at College of DuPage. Hands-on background across metalworking, precision manufacturing, plumbing assistance, grounds maintenance, and warehouse operations.</p>
+          <figure class="about-portrait">
+            <img
+              src="images/michael-nonnie-headshot.jpg"
+              width="405"
+              height="405"
+              alt="Michael Nonnie"
+              decoding="async"
+            >
+          </figure>
+          <p>Dedicated skilled trades and manufacturing professional based in Carol Stream, IL. Currently operating weld lathes, pressure-testing stations, metal lathes, and punch presses at Temprite in West Chicago, IL. ASME GMAW (MIG) Welding Certified since 2021 (kept current) and advancing formal welding training at College of DuPage. Hands-on background across metalworking, precision manufacturing, plumbing assistance, grounds maintenance, and warehouse operations.</p>
         </div>
       </section>
 
@@ -729,7 +771,7 @@
         </div>
         <div class="skills-grid">
           <article class="skill-card">
-            <h3>MIG Welding (ASME Certified)</h3>
+            <h3>GMAW (MIG) Welding (ASME Certified)</h3>
           </article>
           <article class="skill-card">
             <h3>Weld Lathe &amp; Metal Lathe Operation</h3>
@@ -826,7 +868,7 @@
         <div class="edu-grid">
           <article class="edu-card">
             <span class="label">Certification</span>
-            <h3>MIG Welding Certification (ASME)</h3>
+            <h3>GMAW (MIG) Welding Certification (ASME)</h3>
             <p>Certified 2021, Current</p>
           </article>
           <article class="edu-card">
@@ -912,7 +954,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>Michael Nonnie · Production Operator &amp; ASME-Certified MIG Welder</span>
+      <span>Michael Nonnie · Production Operator &amp; ASME-Certified GMAW (MIG) Welder</span>
       <span>Carol Stream, Illinois</span>
     </div>
   </footer>
