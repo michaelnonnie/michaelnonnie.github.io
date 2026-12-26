@@ -37,7 +37,7 @@
     "@type": "Person",
     "name": "Michael Nonnie",
     "url": "https://michaelnonnie.github.io/",
-    "image": "https://michaelnonnie.github.io/images/weld-lathe.jpg",
+    "image": "https://michaelnonnie.github.io/images/michael-nonnie-headshot.jpg",
     "jobTitle": "Production Operator & ASME-Certified MIG Welder",
     "email": "michaelnonnie89@gmail.com",
     "worksFor": { "@type": "Organization", "name": "Temprite" },
@@ -441,13 +441,46 @@
     }
 
     .about-panel {
+      display: grid;
+      gap: 1.2rem 1.55rem;
       padding: clamp(1.2rem, 3vw, 1.8rem);
+    }
+
+    .about-portrait {
+      margin: 0;
+      width: min(15.25rem, 68vw);
+      justify-self: center;
+    }
+
+    .about-portrait img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: 40% 24%;
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 0.1rem);
+      background: #0b0e12;
+      box-shadow: var(--shadow);
     }
 
     .about-panel p {
       margin: 0;
       color: var(--muted);
       max-width: 68ch;
+    }
+
+    @media (min-width: 720px) {
+      .about-panel {
+        grid-template-columns: auto minmax(0, 1fr);
+        align-items: center;
+      }
+
+      .about-portrait {
+        width: 13.5rem;
+        justify-self: start;
+      }
     }
 
     .skills-grid,
@@ -718,6 +751,15 @@
           <span class="section-kicker">Summary</span>
         </div>
         <div class="panel about-panel">
+          <figure class="about-portrait">
+            <img
+              src="images/michael-nonnie-headshot.jpg"
+              width="405"
+              height="405"
+              alt="Michael Nonnie"
+              decoding="async"
+            >
+          </figure>
           <p>Dedicated skilled trades and manufacturing professional based in Carol Stream, IL. Currently operating weld lathes, pressure-testing stations, metal lathes, and punch presses at Temprite in West Chicago, IL. ASME MIG Welding Certified since 2021 (kept current) and advancing formal welding training at College of DuPage. Hands-on background across metalworking, precision manufacturing, plumbing assistance, grounds maintenance, and warehouse operations.</p>
         </div>
       </section>
