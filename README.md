@@ -1,6 +1,6 @@
 # Michael Nonnie
 
-Professional portfolio for **Michael Nonnie**, Production Operator & ASME-Certified MIG Welder based in Carol Stream, Illinois.
+Professional portfolio for **Michael Nonnie**, Production Operator & ASME-Certified GMAW (MIG) Welder based in Carol Stream, Illinois.
 
 Live site: [https://michaelnonnie.github.io](https://michaelnonnie.github.io)
 
